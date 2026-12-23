@@ -5,7 +5,7 @@ CMPEN Fall Semester 2026
 
 ## Copyright & Academic Integrity Notice
 
-**Copyright © [2026] [Matthew Bochner]. All Rights Reserved.**
+**Copyright © 2026 Matthew Bochner. All Rights Reserved.**
 
 This repository is published strictly for portfolio and recruitment purposes to demonstrate my personal engineering skills. 
 
